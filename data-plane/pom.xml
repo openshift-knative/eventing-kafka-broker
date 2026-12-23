@@ -46,21 +46,21 @@
          the vertx modules the BOM import does not manage here (vertx-opentelemetry,
          vertx-junit5) and must match the BOM's vertx version -->
     <vertx.version>4.5.34</vertx.version>
-    <cloudevents.sdk.version>4.0.1</cloudevents.sdk.version>
+    <cloudevents.sdk.version>5.1.0</cloudevents.sdk.version>
     <micrometer.version>1.14.5</micrometer.version>
     <!-- Pinned above the Quarkus BOM's OpenTelemetry version to address CVE-2026-45292 -->
     <opentelemetry.version>1.62.0</opentelemetry.version>
-    <protobuf.version>3.25.8.redhat-00001</protobuf.version>
-    <bucket4j.version>7.6.0</bucket4j.version>
+    <protobuf.version>4.36.2.redhat-00001</protobuf.version>
+    <bucket4j.version>8.0.1</bucket4j.version>
     <slf4j.version>2.0.17</slf4j.version>
     <ch.qos.logback.version>1.5.17</ch.qos.logback.version>
-    <net.logstash.logback.encoder.version>8.0</net.logstash.logback.encoder.version>
+    <net.logstash.logback.encoder.version>9.0</net.logstash.logback.encoder.version>
     <assertj.version>3.27.7</assertj.version>
     <awaitility.version>4.2.0</awaitility.version>
-    <junit.jupiter.version>5.10.5</junit.jupiter.version>
+    <junit.jupiter.version>6.1.3</junit.jupiter.version>
     <mokito.junit.jupiter.version>5.12.0</mokito.junit.jupiter.version>
-    <fabric8.kubernetes.version>7.1.0</fabric8.kubernetes.version>
-    <kafka.version>3.9.0</kafka.version>
+    <fabric8.kubernetes.version>8.0.0</fabric8.kubernetes.version>
+    <kafka.version>4.4.0</kafka.version>
     <debezium.version>3.0.7.Final</debezium.version>
     <jib.version>3.4.6</jib.version>
     <quarkus.version>3.33.4.SP3-redhat-00001</quarkus.version>
@@ -247,7 +247,7 @@
       <dependency>
         <artifactId>mockwebserver</artifactId>
         <groupId>com.squareup.okhttp3</groupId>
-        <version>4.12.0</version>
+        <version>5.5.1</version>
         <scope>test</scope>
       </dependency>
 
